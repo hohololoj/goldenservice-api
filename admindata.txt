@@ -1,0 +1,10 @@
+{
+    "status": true,
+    "newAuthData": {
+        "login": "N$QO58JZH6UT-PUP",
+        "pass": "2KH!S@_NMU@O8T6LYW*P8@3Z@OP-@3$H"
+    },
+    "newAccessToken": "228TP584L6DR867WK9ISJUOS6A76Y4IA4JF22MQ-DU3-FFL0GZHW7RRE9R@CL0I6"
+}
+
+csrf: d8e7222deebd2bce5ebfcf1e51c851779be2e1f7beee0c6f9fe826bbeac0259e.bbf975a44eb95a9d0f6b0a3f9421f3392da0ff1a7393a7bd3011900308e914dd
