@@ -1,0 +1,1 @@
+{"version":3,"file":"deleteManyBulkOrders.dto.js","sourceRoot":"","sources":["../../../../src/modules/bulkOrders/dto/deleteManyBulkOrders.dto.ts"],"names":[],"mappings":";;;;;;;;;;;AAAA,qDAA2E;AAE3E,MAAqB,uBAAuB;IAK3C,GAAG,CAAW;CACd;AAND,0CAMC;AADA;IAJC,IAAA,2BAAS,GAAE;IACX,IAAA,yBAAO,GAAE;IACT,IAAA,4BAAU,GAAE;IACZ,IAAA,0BAAQ,EAAC,EAAC,IAAI,EAAE,IAAI,EAAC,CAAC;;oDACT"}

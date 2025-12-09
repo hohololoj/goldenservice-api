@@ -1,0 +1,1 @@
+{"version":3,"file":"mongo.module.js","sourceRoot":"","sources":["../../../src/modules/mongo/mongo.module.ts"],"names":[],"mappings":";;;;;;;;AAAA,2CAAwC;AACxC,mDAA2C;AAO5B,IAAM,WAAW,GAAjB,MAAM,WAAW;CAAE,CAAA;AAAb,WAAW;IAL/B,IAAA,eAAM,EAAC;QACP,SAAS,EAAE,CAAC,uBAAY,CAAC;QACzB,OAAO,EAAE,CAAC,uBAAY,CAAC;KACvB,CAAC;GAEmB,WAAW,CAAE;kBAAb,WAAW"}
