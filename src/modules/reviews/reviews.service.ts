@@ -23,7 +23,12 @@ export default class ReviewsService{
 			comments: []
 		}
 		
-		return {status: true, rid: (await this.mongoService.insertOne('reviews', review)).insertedId};
+		const rid = (await this.mongoService.insertOne('reviews', review)).insertedId;
+		if(!rid){return {status: false, message: "Не удалось сохранить отзыв"}}
+
+		const product = await this.mongoService.findAndUpdate('products', {_id: pid}, {$inc: {rates: 1, rating: body.rate}}, {returnDocument: 'after'});
+
+		return {status: true, rid: rid, newProduct: product};
 	}
 	async addReviewComment(id: string, body: AddReviewCommentDto){
 		const rid = validObjectId(id);
